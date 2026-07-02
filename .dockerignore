@@ -1,0 +1,40 @@
+# Secrets — never allow real credentials into the build context.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# Version control
+.git
+.gitignore
+
+# Virtualenvs and tooling caches
+.venv
+venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.coverage
+htmlcov
+coverage
+
+# Build artifacts
+dist
+build
+*.egg-info
+
+# Local runtime data / outputs
+outputs
+data
+*.bak
+*-store.json
+
+# Tests are not needed in the runtime image
+tests
+
+# OS cruft
+.DS_Store

@@ -1,0 +1,39 @@
+# --- Secrets / environment --------------------------------------------------
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# --- Python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.python-version.local
+
+# --- Tooling caches ---------------------------------------------------------
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+coverage/
+.coverage
+htmlcov/
+
+# --- Build artifacts --------------------------------------------------------
+dist/
+build/
+*.egg-info/
+
+# --- Node (if any front-end tooling is added) -------------------------------
+node_modules/
+
+# --- Runtime data / outputs -------------------------------------------------
+outputs/
+data/
+*.bak
+*-store.json
+
+# --- OS ---------------------------------------------------------------------
+.DS_Store

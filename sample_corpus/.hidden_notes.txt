@@ -1,0 +1,3 @@
+This is a hidden file for testing local-file safety rejection.
+Hidden files (dot-prefixed) should be rejected by the local-file safety primitives.
+This content should never appear in research results.
